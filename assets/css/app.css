@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css?family=Orelega+One&display=swap');
+
+:root {
+    --colorMarron: #420000;
+    --ColorDorado: #E59500;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    box-sizing: border-box;
+    height: 100%;
+    font-size: 62.5%;
+}
+
+body {
+    background-color: var();
+    font-family: var();
+}
+
+.contenedor {
+    width: 95%;
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.header {
+    background-color: #420000;
+}
+
+.header__logo {
+    height: 10rem;
+    background-image: url('../img/logo.svg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.header__nav a {
+    color: var();
+    font-family: var();
+    font-size: 2.6rem;
+}
+
+/* HERO */
+.hero {
+    height: 40rem;
+    background-image: url('');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.hero__contenido {
+
+}
